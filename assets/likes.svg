@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+  <defs>
+    <linearGradient id="b1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ef4444"/><stop offset="1" stop-color="#7f1d1d" stop-opacity=".2"/></linearGradient>
+    <linearGradient id="b2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#78350f" stop-opacity=".2"/></linearGradient>
+    <linearGradient id="b3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#4c1d95" stop-opacity=".2"/></linearGradient>
+    <linearGradient id="b4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#14532d" stop-opacity=".2"/></linearGradient>
+    <style>
+      .t{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
+      .m{font-family:'Cascadia Code','SF Mono',Consolas,'Courier New',monospace}
+      .card{animation:fade 1s ease-out both}
+      @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+      .glow{animation:glow 10s ease-in-out infinite}
+      @keyframes glow{0%,100%{stroke-opacity:.55}50%{stroke-opacity:1}}
+      .chip{font-size:12px}
+      @media (prefers-reduced-motion: reduce){*{animation:none !important}}
+    </style>
+  </defs>
+  <text class="m" x="4" y="20" fill="#8b949e" font-size="14" letter-spacing="2">WHAT I LIKE WORKING ON</text>
+
+  <g class="card" style="animation-delay:.05s">
+    <rect x="1.5" y="36" width="490" height="190" rx="16" fill="#0d1117" stroke="url(#b1)" stroke-width="2" class="glow"/>
+    <rect x="26" y="60" width="44" height="44" rx="10" fill="#ef4444" fill-opacity=".15" stroke="#ef4444" stroke-opacity=".6"/>
+    <g fill="#fca5a5"><rect x="38" y="72" width="8" height="8"/><rect x="46" y="72" width="8" height="8"/><rect x="54" y="80" width="8" height="8"/><rect x="46" y="88" width="8" height="8"/><rect x="38" y="88" width="8" height="8"/></g>
+    <text class="t" x="86" y="90" fill="#e6edf3" font-size="22" font-weight="700">Game servers</text>
+    <text class="t" x="26" y="140" fill="#c9d1d9" font-size="15">I run Crafted Survival, a Minecraft server that has</text>
+    <text class="t" x="26" y="162" fill="#c9d1d9" font-size="15">had 15,000+ players. Most of it runs on plugins I wrote.</text>
+    <g class="m chip" fill="#fca5a5"><rect x="26" y="186" width="52" height="24" rx="12" fill="#ef4444" fill-opacity=".15"/><text x="52" y="202" text-anchor="middle">Java</text>
+      <rect x="86" y="186" width="60" height="24" rx="12" fill="#ef4444" fill-opacity=".15"/><text x="116" y="202" text-anchor="middle">Paper</text>
+      <rect x="154" y="186" width="76" height="24" rx="12" fill="#ef4444" fill-opacity=".15"/><text x="192" y="202" text-anchor="middle">Velocity</text></g>
+  </g>
+
+  <g class="card" style="animation-delay:.25s">
+    <rect x="508.5" y="36" width="490" height="190" rx="16" fill="#0d1117" stroke="url(#b2)" stroke-width="2" class="glow" style="animation-delay:1.2s"/>
+    <rect x="533" y="60" width="44" height="44" rx="10" fill="#f59e0b" fill-opacity=".15" stroke="#f59e0b" stroke-opacity=".6"/>
+    <rect x="545" y="68" width="20" height="30" rx="4" fill="none" stroke="#fcd34d" stroke-width="2.5"/><circle cx="555" cy="93" r="1.8" fill="#fcd34d"/>
+    <text class="t" x="593" y="90" fill="#e6edf3" font-size="22" font-weight="700">Apps for real people</text>
+    <text class="t" x="533" y="140" fill="#c9d1d9" font-size="15">An iOS app for crafting enthusiasts, for people who</text>
+    <text class="t" x="533" y="162" fill="#c9d1d9" font-size="15">find the current apps too complicated.</text>
+    <g class="m chip" fill="#fcd34d"><rect x="533" y="186" width="52" height="24" rx="12" fill="#f59e0b" fill-opacity=".15"/><text x="559" y="202" text-anchor="middle">Rust</text>
+      <rect x="593" y="186" width="74" height="24" rx="12" fill="#f59e0b" fill-opacity=".15"/><text x="630" y="202" text-anchor="middle">SwiftUI</text></g>
+  </g>
+
+  <g class="card" style="animation-delay:.45s">
+    <rect x="1.5" y="246" width="490" height="190" rx="16" fill="#0d1117" stroke="url(#b3)" stroke-width="2" class="glow" style="animation-delay:2.4s"/>
+    <rect x="26" y="270" width="44" height="44" rx="10" fill="#a78bfa" fill-opacity=".15" stroke="#a78bfa" stroke-opacity=".6"/>
+    <rect x="37" y="281" width="22" height="20" rx="5" fill="none" stroke="#c4b5fd" stroke-width="2.5"/><circle cx="44" cy="291" r="2.2" fill="#c4b5fd"/><circle cx="52" cy="291" r="2.2" fill="#c4b5fd"/><line x1="48" y1="276" x2="48" y2="281" stroke="#c4b5fd" stroke-width="2.5"/>
+    <text class="t" x="86" y="300" fill="#e6edf3" font-size="22" font-weight="700">AI that checks its work</text>
+    <text class="t" x="26" y="350" fill="#c9d1d9" font-size="15">My own Claude Code agents plan, build, review and</text>
+    <text class="t" x="26" y="372" fill="#c9d1d9" font-size="15">test, so I can ship a lot on my own without cutting corners.</text>
+    <g class="m chip" fill="#c4b5fd"><rect x="26" y="396" width="104" height="24" rx="12" fill="#a78bfa" fill-opacity=".15"/><text x="78" y="412" text-anchor="middle">Claude Code</text>
+      <rect x="138" y="396" width="92" height="24" rx="12" fill="#a78bfa" fill-opacity=".15"/><text x="184" y="412" text-anchor="middle">test gates</text></g>
+  </g>
+
+  <g class="card" style="animation-delay:.65s">
+    <rect x="508.5" y="246" width="490" height="190" rx="16" fill="#0d1117" stroke="url(#b4)" stroke-width="2" class="glow" style="animation-delay:3.6s"/>
+    <rect x="533" y="270" width="44" height="44" rx="10" fill="#22c55e" fill-opacity=".15" stroke="#22c55e" stroke-opacity=".6"/>
+    <path d="M545 300 L555 280 L565 300 Z" fill="none" stroke="#86efac" stroke-width="2.5" stroke-linejoin="round"/><line x1="555" y1="300" x2="555" y2="306" stroke="#86efac" stroke-width="2.5"/>
+    <text class="t" x="593" y="300" fill="#e6edf3" font-size="22" font-weight="700">Side quests</text>
+    <text class="t" x="533" y="350" fill="#c9d1d9" font-size="15">Hackathons (DurHack 2025 and 2026), Farming</text>
+    <text class="t" x="533" y="372" fill="#c9d1d9" font-size="15">Simulator mods since 2011, small open source tools.</text>
+    <g class="m chip" fill="#86efac"><rect x="533" y="396" width="44" height="24" rx="12" fill="#22c55e" fill-opacity=".15"/><text x="555" y="412" text-anchor="middle">Lua</text>
+      <rect x="585" y="396" width="72" height="24" rx="12" fill="#22c55e" fill-opacity=".15"/><text x="621" y="412" text-anchor="middle">Blender</text>
+      <rect x="665" y="396" width="98" height="24" rx="12" fill="#22c55e" fill-opacity=".15"/><text x="714" y="412" text-anchor="middle">TypeScript</text></g>
+  </g>
+</svg>

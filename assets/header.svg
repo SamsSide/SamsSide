@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f17"/><stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <radialGradient id="r" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#b91c1c" stop-opacity=".55"/><stop offset="1" stop-color="#b91c1c" stop-opacity="0"/></radialGradient>
+    <radialGradient id="a" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#d97706" stop-opacity=".5"/><stop offset="1" stop-color="#d97706" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#16a34a" stop-opacity=".5"/><stop offset="1" stop-color="#16a34a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fca5a5"/><stop offset=".5" stop-color="#fcd34d"/><stop offset="1" stop-color="#86efac"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+    </pattern>
+    <clipPath id="card"><rect width="1000" height="280" rx="18"/></clipPath>
+    <style>
+      .t{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
+      .m{font-family:'Cascadia Code','SF Mono',Consolas,'Courier New',monospace}
+      .blk{animation:rise 18s linear infinite;opacity:0}
+      .d1{animation:dx 30s ease-in-out infinite}.d2{animation:dy 26s ease-in-out infinite}.d3{animation:dx2 34s ease-in-out infinite}
+      @keyframes dx{50%{transform:translateX(110px)}}@keyframes dy{50%{transform:translateY(-70px)}}@keyframes dx2{50%{transform:translateX(-110px)}}
+      @keyframes rise{0%{transform:translateY(0);opacity:0}10%{opacity:.5}80%{opacity:.35}100%{transform:translateY(-260px);opacity:0}}
+      @media (prefers-reduced-motion: reduce){*{animation:none !important}}
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="280" fill="url(#bg)"/>
+    <circle class="d1" cx="140" cy="60" r="220" fill="url(#r)"/>
+    <circle class="d2" cx="520" cy="300" r="240" fill="url(#a)"/>
+    <circle class="d3" cx="900" cy="40" r="230" fill="url(#g)"/>
+    <rect width="1000" height="280" fill="url(#grid)"/>
+    <!-- floating pixel blocks -->
+    <g>
+      <rect class="blk" x="60"  y="270" width="14" height="14" fill="#ef4444" style="animation-delay:0s"/>
+      <rect class="blk" x="330" y="270" width="12" height="12" fill="#22c55e" style="animation-delay:4.1s"/>
+      <rect class="blk" x="760" y="270" width="14" height="14" fill="#f59e0b" style="animation-delay:5.6s"/>
+      <rect class="blk" x="880" y="270" width="12" height="12" fill="#22c55e" style="animation-delay:3.3s"/>
+    </g>
+    <text class="m" x="500" y="78" fill="#8b949e" font-size="15" text-anchor="middle" letter-spacing="3">HI, I'M</text>
+    <text class="t" x="500" y="148" fill="url(#name)" font-size="72" font-weight="800" text-anchor="middle" letter-spacing="-1">Sam Makin</text>
+    <text class="t" x="500" y="194" fill="#e6edf3" font-size="24" text-anchor="middle">I like fixing things that annoy people</text>
+    <text class="m" x="500" y="238" fill="#8b949e" font-size="14" text-anchor="middle">Computer Science @ Durham  ·  runs Crafted Survival  ·  Yorkshire, UK</text>
+  </g>
+  <rect x=".5" y=".5" width="999" height="279" rx="18" fill="none" stroke="#30363d"/>
+</svg>
